@@ -149,4 +149,5 @@ python make_examples.py
 ## Credits
 
 - [NeuralFoil](https://github.com/peterdsharpe/NeuralFoil) by Peter Sharpe: aerodynamic labels for training and the verification gate.
-- TODO: source of airfoil coordinate database
+- Airfoil coordinates and the OpenFOAM cross-check data: K. Agarwal, V. Vijaykrishnan, D. Mohanty and M. Murugaiah, "A Comprehensive Dataset of the Aerodynamic and Geometric Coefficients of Airfoils in the Public Domain", Data 9(5), 64 (2024), https://doi.org/10.3390/data9050064. Dataset (MIT License): https://github.com/kanakaero/Dataset-of-Aerodynamic-and-Geometric-Coefficients-of-Airfoils. According to the dataset authors, the original airfoil files come from the UIUC Airfoil Data Site and Airfoil Tools.
+- Lift, drag and moment labels: computed by me with NeuralFoil 0.3.3 (P. Sharpe and R. J. Hansman, "NeuralFoil: An Airfoil Aerodynamics Analysis Tool Using Physics-Informed Machine Learning", arXiv:2503.16323). These labels are not taken from the dataset above.
