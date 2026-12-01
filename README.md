@@ -65,8 +65,9 @@ The dataset has **5,329 airfoils**: 2,829 real airfoil files (only 1,501 distinc
 are near-identical twins) plus 2,500 synthetic shapes. **5,303 airfoils** passed NeuralFoil's
 confidence filter (confidence >= 0.5) and were used for training and testing.
 
-An **ensemble of 5 small neural networks** was trained on about **450,000 NeuralFoil results** for
-these airfoils. Given a shape and a flight
+NeuralFoil computed **452,965 results** (5,329 airfoils x 5 Reynolds numbers x 17 angles of attack);
+about **424,000** passed the confidence filter and were used for training and testing. With these, an
+**ensemble of 5 small neural networks** was trained. Given a shape and a flight
 condition, it predicts lift, drag and pitching moment in microseconds, fast enough to try thousands
 of shapes during a search.
 
