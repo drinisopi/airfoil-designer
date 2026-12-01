@@ -4,8 +4,6 @@ Designs a wing section (airfoil) for a small fixed-wing drone, using machine lea
 
 **Live app:** https://airfoil-designer.streamlit.app
 
-Video walkthrough: TODO
-
 ## What it does
 
 You enter the drone's **mass**, **wingspan**, **chord** (wing depth, front to back), the **mission**
