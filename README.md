@@ -62,8 +62,9 @@ airfoil shapes
 ## The ML in brief
 
 The dataset has **5,329 airfoils**: 2,829 real airfoil files (only 1,501 distinct shapes; the rest
-are near-identical twins) plus 2,500 synthetic shapes. **5,303 airfoils** passed NeuralFoil's
-confidence filter (confidence >= 0.5) and were used for training and testing.
+are near-identical twins) plus 2,500 synthetic shapes. The confidence filter
+(NeuralFoil confidence >= 0.5) is applied to each individual result, so low-confidence results are
+removed one by one; **5,303 airfoils** kept at least part of their results.
 
 NeuralFoil computed **452,965 results** (5,329 airfoils x 5 Reynolds numbers x 17 angles of attack);
 about **424,000** passed the confidence filter and were used for training and testing. With these, an
