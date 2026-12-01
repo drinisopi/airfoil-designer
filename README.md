@@ -61,8 +61,12 @@ airfoil shapes
 
 ## The ML in brief
 
+The dataset has **5,329 airfoils**: 2,829 real airfoil files (only 1,501 distinct shapes; the rest
+are near-identical twins) plus 2,500 synthetic shapes. **5,303 airfoils** passed NeuralFoil's
+confidence filter (confidence >= 0.5) and were used for training and testing.
+
 An **ensemble of 5 small neural networks** was trained on about **450,000 NeuralFoil results** for
-**5,303 airfoils** (1,501 distinct real shapes plus 2,500 synthetic ones). Given a shape and a flight
+these airfoils. Given a shape and a flight
 condition, it predicts lift, drag and pitching moment in microseconds, fast enough to try thousands
 of shapes during a search.
 
@@ -134,6 +138,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+numpy is pinned to 2.4.6 because `optimizer_state.pkl` was created with that version.
+
 To regenerate the precomputed examples (after changing the code, model files or default drone):
 
 ```bash
@@ -142,5 +148,5 @@ python make_examples.py
 
 ## Credits
 
-- NeuralFoil by Peter Sharpe: aerodynamic labels for training and the verification gate.
+- [NeuralFoil](https://github.com/peterdsharpe/NeuralFoil) by Peter Sharpe: aerodynamic labels for training and the verification gate.
 - TODO: source of airfoil coordinate database
